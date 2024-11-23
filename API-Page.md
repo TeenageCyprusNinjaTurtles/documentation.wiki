@@ -1,4 +1,10 @@
-# Enums
+## Common
+### ErrorEnum
+- OK
+- DOESNT_EXISTS
+- ACCESS_ERROR
+
+
 ## User Releated
 ### User Levels
 - 0: GUEST token wasn't provided
@@ -16,11 +22,6 @@
     "phone": "String"
 ```
 
-## Events Releated
-### Errors
-- OK
-- DOESNT_EXISTS
-- ACCESS_ERROR
 
 # Authorisations
 Header `Token` with token received from [/user/auth](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#userauth) handler
@@ -43,9 +44,9 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 
 
 **response**
-- 200 OK: User created
-- 208 Already Reported: User already exists
-- 204 Error: Something wrong (e.g. empty password)
+{
+    "result": ErrorEnum
+}
 
 ### /user/auth
 **request**
