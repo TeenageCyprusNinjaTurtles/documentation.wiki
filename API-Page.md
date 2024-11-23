@@ -6,6 +6,17 @@
 - 2: MAINTAINER: Event Manager
 - 3: ADMIN: Admin
 
+### UserObject
+```json
+    "name": "String",
+    "location": "String",
+    "level" : "Number",
+    "email": "String",
+    "password": "String",
+    "organization" "String?" 
+    "phone": "String"
+```
+
 ## Events Releated
 ### Errors
 - OK
@@ -23,14 +34,8 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 **request**
 ```json
 {
-    "name": String,
+    UserObject...
     "password": String,
-    "location": String,
-    "level" : Number,
-    "email": String,
-    "password": String,
-    "organization" String? 
-    "phone": String
 }
 ```
 **notes**
@@ -76,9 +81,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 **response**
 ```json
 {
-    "name": String,
-    "location": String,
-    "level" : Number,
+   UserObject
 }
 ```
 
