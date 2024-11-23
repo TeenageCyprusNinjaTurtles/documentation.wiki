@@ -10,6 +10,7 @@
     "email": String,
     "password": String
 }
+```
 
 **response**
 - 200 OK: User created
