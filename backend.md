@@ -21,3 +21,23 @@ flowchart TD
 ### Additional Headers from Auth-Proxy
 - X-User-Email: User E-Mail
 - X-User-Level: User Level
+
+
+## ENV Variables
+### Auth-Proxy
+|name|default|
+|-----|------|
+|AUTH_PROXY_PORT|8081|
+|AUTH_PROXY_HOST|localhost|
+|REDIS_HOST|127.0.0.1|
+|REDIS_PORT|6379|
+
+### Auth-Service
+|name|default|
+|----|-------|
+|LISTEN_HOST|localhost|
+|LISTEN_PORT|5000|
+|DATABASE_HOST|localhost|
+|DATABASE_PORT|5432|
+|DATABASE_USER|postgres|
+|DATABASE_PASS|cHt0UFBbszX0YK7|
