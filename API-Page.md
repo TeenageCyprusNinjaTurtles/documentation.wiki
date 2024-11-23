@@ -163,7 +163,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
     "name": String[],
     "location": String[],
     "startFrom": String
-    "durationLT": String,
+    "durationMax": String,
     "skills": String[]
 }
 ```
