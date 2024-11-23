@@ -12,7 +12,6 @@
     "location": "String",
     "level" : "Number",
     "email": "String",
-    "password": "String",
     "organization" "String?" 
     "phone": "String"
 ```
