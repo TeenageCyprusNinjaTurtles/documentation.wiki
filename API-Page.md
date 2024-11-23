@@ -16,7 +16,7 @@
 - 200 OK: User created
 - 208 Already Reported: User already exists
 - 204 Error: Something wrong (e.g. empty password)
-```
+
 ### /auth
 **request**
 ```json
