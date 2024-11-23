@@ -24,7 +24,7 @@
 
 
 # Authorisations
-Header `Token` with token received from [/user/auth](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#userauth) handler
+Header `X-Auth-Token` with token received from [/user/auth](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#userauth) handler
 
 # Endpoints
 
