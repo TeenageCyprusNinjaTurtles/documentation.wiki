@@ -19,5 +19,5 @@ flowchart TD
 ```
 
 ### Additional Headers from Auth-Proxy
-X-User-Email: User E-Mail
-X-User-Level: User Level
+- X-User-Email: User E-Mail
+- X-User-Level: User Level
