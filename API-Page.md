@@ -1,10 +1,16 @@
 # Enums
 ## User Releated
 ### User Levels
-- GUEST: token wasn't provided
-- USER: Volunteer
-- MAINTAINER: Event Manager
-- ADMIN: Admin
+- 0: GUEST token wasn't provided
+- 1: USER: Volunteer
+- 2: MAINTAINER: Event Manager
+- 3: ADMIN: Admin
+
+## Events Releated
+### Errors
+- OK
+- DOESNT_EXISTS
+- ACCESS_ERROR
 
 # Authorisations
 Header `Token` with token received from [/user/auth](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#userauth) handler
@@ -73,3 +79,97 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
     "level" : Number,
 }
 ```
+
+
+## Event Management
+### /event/create
+**request**
+```json
+{
+    "name": String,
+    "location": String,
+    "start": String,
+    "duration": String,
+    "description": String    
+}
+```
+**response**
+```json
+{
+    "id": String
+}
+```
+### /event/delete
+**request**
+```json
+{
+    "id": String
+}
+```
+**response**
+```json
+{
+    "result": String
+}
+```
+
+**notes**
+- Result from #Errors
+- Could be done only by creator or admin
+### /event/update
+**request**
+```json
+{
+    "id": String,
+    "name": String,
+    "location": String,
+    "start": String,
+    "duration": String,
+    "description": String    
+}
+```
+**response**
+```json
+{
+    "result": String
+}
+```
+**notes**
+- Result from #Errors
+- Could be created only by creator or admin
+### /event/get
+**request**
+```json
+{
+    "id": String
+}
+```
+**response**
+```json
+{
+    "name": String,
+    "location": String,
+    "start": String,
+    "duration": String,
+    "description": String    
+}
+```
+### /events/get
+**request**
+```json
+{
+    "name": String[],
+    "location": String[],
+    "startFrom": String
+    "durationLT": String,
+    "skills": String[]
+}
+```
+**response**
+```json
+{
+    "events": EventObject[]
+}
+```
+**notes**
+- Event Object result of `/event/get`
