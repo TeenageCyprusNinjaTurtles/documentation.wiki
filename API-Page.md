@@ -64,6 +64,13 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
    "expiration": String
 }
 ```
+**internal response**
+```json
+{
+   "token": String,
+   "level": UserLevel
+}
+```
 - Fail
 ```json
 {
