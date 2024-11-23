@@ -33,7 +33,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 **request**
 ```json
 {
-    UserObject...
+    "user": UserObject,
     "password": String,
 }
 ```
@@ -80,7 +80,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 **response**
 ```json
 {
-   UserObject
+   "user": UserObject
 }
 ```
 
