@@ -30,6 +30,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
     "email": String,
     "password": String,
     "organization" String? 
+    "phone": String
 }
 ```
 **notes**
