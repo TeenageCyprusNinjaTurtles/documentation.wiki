@@ -61,7 +61,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 ```json
 {
    "token": String,
-   "expiration": String
+   "expiration": Number
 }
 ```
 **internal response**
