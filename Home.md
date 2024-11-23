@@ -19,7 +19,7 @@ Welcome to the documentation wiki!
 - [Untitled UI](https://www.untitledui.com/)
 
 ## Backend
-- [Scema](backend/schema)
+- [Schema](backend/schema)
 
 ## DEV
 - Dashboard + Admin suited UI Kits
