@@ -114,7 +114,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 ```
 
 **notes**
-- Result from #Errors
+- Result from [Errors](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#errors)
 - Could be done only by creator or admin
 ### /event/update
 **request**
@@ -135,7 +135,7 @@ Header `Token` with token received from [/user/auth](https://github.com/TeenageC
 }
 ```
 **notes**
-- Result from #Errors
+- Result from [Errors](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#errors)
 - Could be created only by creator or admin
 ### /event/get
 **request**
