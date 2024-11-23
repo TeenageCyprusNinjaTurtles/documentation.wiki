@@ -6,12 +6,14 @@
 - MAINTAINER: Event Manager
 - ADMIN: Admin
 
+# Authorisations
+Header `Token` with token received from [/user/auth]() handler
 
 # Endpoints
 
 ## User Management
 
-### /create_user
+### /user/create
 **request**
 ```json
 {
@@ -25,7 +27,7 @@
 ```
 **notes**
 - level: [User Level](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#user-levels)
-- levels that higher that USER can be created only with admin
+- levels that higher that USER can be created only with admin rights
 
 
 **response**
@@ -33,7 +35,7 @@
 - 208 Already Reported: User already exists
 - 204 Error: Something wrong (e.g. empty password)
 
-### /auth
+### /user/auth
 **request**
 ```json
 {
@@ -53,5 +55,21 @@
 ```json
 {
    "error": String
+}
+```
+### /user/get
+**request**
+```json
+{
+  "email": String
+}
+```
+
+**response**
+```json
+{
+    "name": String,
+    "location": String,
+    "level" : Number,
 }
 ```
