@@ -1,5 +1,16 @@
-# User Management
+# Enums
+## User Releated
+### User Levels
+- GUEST: token wasn't provided
+- USER: Volunteer
+- MAINTAINER: Event Manager
+- ADMIN: Admin
+
+
+# Endpoints
+
 ## User Management
+
 ### /create_user
 **request**
 ```json
@@ -7,10 +18,14 @@
     "name": String,
     "password": String,
     "location": String,
+    "level" : Number,
     "email": String,
     "password": String
 }
 ```
+**notes**
+- level: [[#User-Level]]
+
 
 **response**
 - 200 OK: User created
