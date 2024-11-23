@@ -24,7 +24,8 @@
 }
 ```
 **notes**
-- level: [[#User-Level]]
+- level: [User Level](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#user-levels)
+- levels that higher that USER can be created only with admin
 
 
 **response**
