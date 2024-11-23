@@ -12,6 +12,9 @@ Welcome to the documentation wiki!
 
 # Technologies
 
+## API
+[[API Page]]
+
 ## UI
 - [Untitled UI](https://www.untitledui.com/)
 
