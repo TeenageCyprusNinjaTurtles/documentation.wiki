@@ -7,7 +7,7 @@
 - ADMIN: Admin
 
 # Authorisations
-Header `Token` with token received from [/user/auth]() handler
+Header `Token` with token received from [/user/auth](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#userauth) handler
 
 # Endpoints
 
