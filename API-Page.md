@@ -101,7 +101,7 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
 {
     "name": String,
     "location": String,
-    "start": String,
+    "start": String, #%Y-%m-%d %H:%M:%S
     "duration": String,
     "description": String    
 }
