@@ -175,7 +175,8 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
     "location": String[],
     "startFrom": String
     "durationMax": String,
-    "skills": String[]
+    "skills": String[],
+    "creator": String[]
 }
 ```
 **response**
