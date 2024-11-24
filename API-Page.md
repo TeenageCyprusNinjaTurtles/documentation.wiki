@@ -109,7 +109,7 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
 **response**
 ```json
 {
-    "id": String
+    "id": Number
 }
 ```
 ### /event/delete
@@ -154,7 +154,7 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
 **request**
 ```json
 {
-    "id": String
+    "id": Number
 }
 ```
 **response**
