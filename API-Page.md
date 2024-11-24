@@ -30,6 +30,14 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
 
 ## User Management
 
+### GET /user (???)
+**response**
+```json
+{
+   "user": UserObject
+}
+```
+
 ### /user/create
 **request**
 ```json
