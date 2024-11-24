@@ -150,7 +150,7 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
 **notes**
 - Result from [Errors](https://github.com/TeenageCyprusNinjaTurtles/documentation/wiki/API-Page#errors)
 - Could be created only by creator or admin
-### /event/get
+### /event/get_one
 **request**
 ```json
 {
@@ -167,7 +167,7 @@ Header `X-Auth-Token` with token received from [/user/auth](https://github.com/T
     "description": String    
 }
 ```
-### /events/get
+### /event/get_many
 **request**
 ```json
 {
